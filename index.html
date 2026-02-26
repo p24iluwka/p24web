@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daccord</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <aside class="servers-sidebar">
+        <div class="window-controls">
+          <span class="dot close"></span>
+          <span class="dot minimize"></span>
+          <span class="dot maximize"></span>
+        </div>
+        <div
+          class="server-icon active"
+          style="background: linear-gradient(135deg, #a855f7, #ec4899)"
+        >
+          <i class="fa-solid fa-d"></i>
+        </div>
+        <div class="server-icon">
+          <img
+            src="https://via.placeholder.com/48/242538/ffffff?text=S1"
+            alt="Server 1"
+          />
+        </div>
+        <div class="server-icon">
+          <img
+            src="https://via.placeholder.com/48/242538/ffffff?text=S2"
+            alt="Server 2"
+          />
+        </div>
+        <div class="server-icon">
+          <img
+            src="https://via.placeholder.com/48/242538/ffffff?text=S3"
+            alt="Server 3"
+          />
+        </div>
+        <div class="server-icon">
+          <i class="fa-solid fa-compass"></i>
+        </div>
+        <div class="server-icon add-server">
+          <i class="fa-solid fa-plus"></i>
+        </div>
+      </aside>
+
+      <nav class="menu-sidebar">
+        <h2 class="menu-title">Explore</h2>
+        <ul class="nav-links">
+          <li class="active"><i class="fa-solid fa-compass"></i> Home</li>
+          <li><i class="fa-solid fa-music"></i> Music</li>
+          <li><i class="fa-solid fa-gamepad"></i> Gaming</li>
+          <li><i class="fa-solid fa-graduation-cap"></i> Education</li>
+          <li><i class="fa-solid fa-microchip"></i> Science & Tech</li>
+          <li><i class="fa-solid fa-play"></i> Entertainment</li>
+          <li><i class="fa-solid fa-building-columns"></i> Student Hubs</li>
+        </ul>
+
+        <div class="user-controls-area">
+          <div class="audio-visualizer">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+          </div>
+          <div class="user-panel">
+            <img
+              src="https://via.placeholder.com/32/a855f7/ffffff?text=S"
+              alt="Avatar"
+              class="small-avatar"
+            />
+            <span class="username">sophiefortune</span>
+            <div class="control-icons">
+              <i class="fa-solid fa-microphone"></i>
+              <i class="fa-solid fa-headphones"></i>
+              <i class="fa-solid fa-gear"></i>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content">
+        <header class="top-search">
+          <div class="search-bar">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Explore" />
+          </div>
+        </header>
+
+        <section class="hero-banner">
+          <div class="hero-content">
+            <h1>Find Your Community<br />on Daccord</h1>
+          </div>
+        </section>
+
+        <section class="content-section">
+          <div class="section-header">
+            <h3>Featured Community</h3>
+            <a href="#" class="see-all">See all</a>
+          </div>
+          <div class="cards-grid">
+            <article class="card card-bg-1">
+              <div class="card-icon">
+                <i class="fa-solid fa-vr-cardboard"></i>
+              </div>
+              <div class="card-info">
+                <h4>Virtual Reality</h4>
+                <p>
+                  A community for VR and novices alike, regular and friendly
+                  chat.
+                </p>
+                <div class="card-stats">
+                  <span
+                    ><i class="fa-solid fa-circle user-online"></i> 5,678
+                    Online</span
+                  >
+                  <span><i class="fa-solid fa-users"></i> 345,678 Members</span>
+                </div>
+              </div>
+            </article>
+            <article class="card card-bg-2">
+              <div class="card-icon"><i class="fa-solid fa-gamepad"></i></div>
+              <div class="card-info">
+                <h4>Game Play</h4>
+                <p>Always a new challenge. Great place to make new friends.</p>
+                <div class="card-stats">
+                  <span
+                    ><i class="fa-solid fa-circle user-online"></i> 28,628
+                    Online</span
+                  >
+                  <span><i class="fa-solid fa-users"></i> 527,955 Members</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-section">
+          <div class="section-header">
+            <h3>Popular Right Now</h3>
+            <a href="#" class="see-all">See all</a>
+          </div>
+          <div class="cards-grid">
+            <article class="card card-bg-3">
+              <div class="card-icon hex-icon"></div>
+              <div class="card-info">
+                <h4>3D Art</h4>
+                <p>A great place to discuss art.</p>
+                <div class="card-stats">
+                  <span><i class="fa-solid fa-users"></i> 345,678 Members</span>
+                </div>
+              </div>
+            </article>
+            <article class="card card-bg-4">
+              <div class="card-icon hex-icon dark"></div>
+              <div class="card-info">
+                <h4>NFT</h4>
+                <p>An NFT community so that everyone can share their NFTs.</p>
+                <div class="card-stats">
+                  <span><i class="fa-solid fa-users"></i> 887,789 Members</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <aside class="right-sidebar">
+        <div class="top-icons">
+          <i class="fa-solid fa-inbox"></i>
+          <i class="fa-solid fa-bell"></i>
+          <i class="fa-solid fa-comment-dots"></i>
+          <i class="fa-solid fa-gear"></i>
+        </div>
+
+        <div class="profile-widget">
+          <div class="avatar-large-container">
+            <img
+              src="https://via.placeholder.com/100/a855f7/ffffff?text=S"
+              alt="Profile"
+              class="avatar-large"
+            />
+          </div>
+          <h3>Sophie Fortune</h3>
+          <span class="handle">@sophiefortune</span>
+        </div>
+
+        <div class="new-members-section">
+          <div class="section-header">
+            <h4>New Members</h4>
+            <a href="#" class="see-all">See all</a>
+          </div>
+          <div class="member-item">
+            <div class="member-avatar"></div>
+            <div class="member-info">
+              <p>Anne Couture</p>
+              <span>5 min ago</span>
+            </div>
+          </div>
+          <div class="member-item">
+            <div class="member-avatar"></div>
+            <div class="member-info">
+              <p>Miriam Soleil</p>
+              <span>20 min ago</span>
+            </div>
+          </div>
+          <div class="member-item">
+            <div class="member-avatar"></div>
+            <div class="member-info">
+              <p>Marie Laval</p>
+              <span>35 min ago</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="follow-section">
+          <p>Follow me</p>
+          <div class="social-tag">
+            <div class="social-icon dark">
+              <i class="fa-brands fa-dribbble"></i>
+            </div>
+            <span>@aksondesign</span>
+          </div>
+          <div class="social-tag">
+            <div class="social-icon blue">
+              <i class="fa-brands fa-twitter"></i>
+            </div>
+            <span>@aksonvady</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </body>
+</html>
